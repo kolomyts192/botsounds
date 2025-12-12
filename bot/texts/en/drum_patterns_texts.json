@@ -1,0 +1,21 @@
+{
+
+  "message": {
+
+    "drum_patterns": "<b>Drum Patterns</b>\n\n🥁 Select Volume (VOL.) to view available drum patterns.\n\nEach volume contains unique styles and patterns for music creation.",
+
+    "styles_tom": "<b>Drum Patterns / {tom_name}{tom_description}</b>\n\nSelect style:",
+
+    "patterns": "<b>Drum Patterns / {tom_name} / {style_name}{style_description}</b>\n\nSelect pattern:",
+
+    "pattern_preview": "<b>Drum Patterns / {tom_name} / {style_name} / {name}</b>\n\n<b>Step sequence</b>\n--------\n{step_sequence}\n\n{window_sequence}\n\n<i>{decription}</i>"
+
+  },
+
+  "kb": {
+    "download_samples": "📥 Download samples",
+    "download_samples_locked": "🔒 Download samples",
+    "listen_example": "Listen to example 🎹"
+  }
+
+}

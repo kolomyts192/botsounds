@@ -1,0 +1,21 @@
+{
+
+  "message": {
+
+    "drum_patterns": "<b>Ударные партии</b>\n\n🥁 Выбери том (VOL.) для просмотра доступных барабанных паттернов.\n\nКаждый том содержит уникальные стили и паттерны для создания музыки.",
+
+    "styles_tom": "<b>Ударные партии / {tom_name}{tom_description}</b>\n\nВыбери стиль:",
+
+    "patterns": "<b>Ударные партии / {tom_name} / {style_name}{style_description}</b>\n\nВыбери паттерн:",
+
+    "pattern_preview": "<b>Ударные партии / {tom_name} / {style_name} / {name}</b>\n\n<b>Пошаговый секвенсер</b>\n--------\n{step_sequence}\n\n{window_sequence}\n\n<i>{decription}</i>"
+
+  },
+
+  "kb": {
+    "download_samples": "📥 Скачать семплы",
+    "download_samples_locked": "🔒 Скачать семплы",
+    "listen_example": "Прослушать пример 🎹"
+  }
+
+}

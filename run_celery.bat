@@ -1,0 +1,1 @@
+celery -A BaseBotPro worker --loglevel=info --pool=solo

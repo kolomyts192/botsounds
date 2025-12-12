@@ -1,0 +1,27 @@
+{
+  "message": {
+    "subscribe_info": "*Brief description of features/actions + possibility to add additional features..\n\nChoose subscription:",
+    "enter_email": "📧 Enter your email for receipt:",
+    "enter_email_with_saved": "📧 Enter your email for receipt:\n\n💾 Saved email: {email}",
+    "invalid_email": "❌ Invalid email format. Please try again:",
+    "payment_created": "💳 Payment created! Click the button below to pay.",
+    "checking_payment": "⏳ Checking payment status...",
+    "payment_success": "✅ Payment successful! Subscription activated.",
+    "payment_pending": "⏳ Payment is being processed. Try checking again in a few seconds.",
+    "payment_canceled": "❌ Payment canceled.",
+    "payment_failed": "❌ Error checking payment.",
+    "subscription_active": "✅ You have an active subscription until {end_date}",
+    "no_subscription": "❌ You don't have an active subscription.",
+    "trial_expired": "❌ Trial period has ended.\n\nTo continue, please subscribe.",
+    "trial_available": "🎁 You have a trial period!\n\nYou can try for free:\n• 1 drum pattern view\n• 1 hotkey view\n• 1 AI chat question\n\nAfter that, a subscription will be required."
+  },
+  "kb": {
+    "months": "months",
+    "use_saved_email": "✅ Use saved",
+    "change_email": "✏️ Change email",
+    "pay": "💳 Pay",
+    "check_payment": "✅ Check payment",
+    "back": "◀️ Back"
+  }
+}
+

@@ -1,0 +1,32 @@
+{
+
+  "message": {
+
+    "devices": "<b>Devices</b>\n\nSelect manufacturer",
+
+    "device_models": "<b>Devices / {device_name}</b>\n\nSelect the model you are interested in",
+
+    "hot_keys": "<b>Devices / {device_name} / {model_device_name}</b>\n\nYou can ask a question directly in the chat — 🤖 <b>Ask AI a question</b>\n\nOr go further and find 🔑 <b>Hotkeys</b> that interest you",
+
+    "hot_key_preview": "<b>Devices / {device_name} / {model_device_name} / {name}</b>\n\n🎛 <b>{name}</b>\n\nID: {name_id}\nCombination: {combination}\nCategory: {category}\nMode: {mode}\n\n<i>{decription}</i>\n\nInfo: {info}\n\n{tags}",
+
+    "ai_chat_start": "<b>Devices / {device_name} / {model_device_name} / AI Chat</b>\n\n🤖 Ask a question about this device. I'll help you understand the hotkeys and functions.",
+
+    "ai_chat_thinking": "⏳ Thinking...",
+
+    "ai_chat_error": "❌ An error occurred while processing the request. Please try again.",
+    
+    "ai_chat_no_instructions": "❌ There are no instructions for this device. The instruction has not been uploaded to the system.",
+    
+    "hot_keys_search": "<b>Devices / {device_name} / {model_device_name} / Hotkeys</b>\n\nWrite part of the name or key combination. Keys should be written in Latin.\n\nExample: shift + pad 1 or [REMAIN] + [BUS FX].\n\nYou can also search by keywords. Example: #efx",
+    
+    "hot_keys_search_no_results": "❌ Nothing found for your query. Please try changing your query."
+  },
+
+  "kb": {
+    "hot_keys": "🔑 Hot Keys",
+    "ask_ai": "🤖 Ask AI",
+    "stop_ai": "🛑 Stop"
+  }
+
+}

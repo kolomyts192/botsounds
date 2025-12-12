@@ -1,0 +1,10 @@
+{
+    "message" : {
+        "unknown_command": "😬 Unknown command\n\nAvailable commands:\n/start - start bot\n/help - contact support\n/choose_language - choose language\n/plans - subscription plans\n/status - subscription status"
+    },
+
+    "kb" : {
+        "back_to_main_menu" : "◀️ Back to main menu",
+        "back" : "◀️ Back"
+    }
+}

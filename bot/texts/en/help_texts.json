@@ -1,0 +1,12 @@
+{
+    "message": {
+        "faq": "<b>❓ Frequently Asked Questions</b>\n\n🎛 Devices\nSelect manufacturer → model. On the model screen you can:\n\n• ask a question in free text (e.g.: \"how to resample with MFX\");\n\n• click \"Go to 🔑 Hot Keys\" and search by words/combinations (shift, resample, [REMAIN] + [BUS FX]). Currently hotkeys are available for Roland SP-404MKII.\n\n🥁 Drum Patterns\nThis section contains styles and patterns by volumes (VOL.1, VOL.2…). Inside each pattern there is a 📥 Download samples button (if a link is added), you can download samples for your drum sections.\n\n💳 Payment\nPayment is made through YooKassa. Select a subscription plan, enter your email for receipt and follow the payment instructions.",
+        "help": "<b>Help / Error Report</b>\n\n⁉️ Something not working or have a question? Write directly in chat - the bot will forward it to support.\n\nExamples:\n\n- bot doesn't respond to commands\n\n- hotkeys for SP-404 not loading",
+        "empty_message": "❌ Message cannot be empty. Please describe your problem or question.",
+        "ticket_created": "✅ Your message has been sent to support. We will respond to you as soon as possible.",
+        "ticket_closed": "✅ Ticket #{ticket_id} closed. Response sent to user."
+    },
+    "kb": {
+        "create_ticket": "🆘 Ask a question in chat/report an error"
+    }
+}

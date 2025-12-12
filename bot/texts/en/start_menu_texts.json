@@ -1,0 +1,31 @@
+{
+
+  "message": {
+
+    "start_menu": "🎛 Welcome to the bot for working with music devices!\n\n📋 What the bot can do:\n• 🎛 Search for hotkeys for devices (Roland SP-404MKII and others)\n• 🤖 AI assistant for answering questions about devices\n• 🥁 Collection of drum patterns and samples\n• 📥 Download samples for drum sections\n\n💳 Subscription status: {subscription_status}\n📅 Days remaining: {remaining_days}\n\nSelect a section:",
+
+    "choose_language": "Choose language"
+
+  },
+
+  "kb": {
+
+    "choose_language": "🔄 Choose language",
+
+    "ru": "Russian",
+
+    "en": "English",
+
+    "de": "German",
+
+    "help": "🆘 Help",
+
+    "devices": "🎛 Devices",
+
+    "drum_patterns": "🥁 Drum patterns",
+
+    "subscribe": "💸 Subscription"
+
+  }
+
+}
